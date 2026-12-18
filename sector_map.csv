@@ -1,51 +1,752 @@
 ,sector
-ITC.NS,Consumer Defensive
-SHRIRAMFIN.NS,Financial Services
-BEL.NS,Industrials
-LT.NS,Industrials
-ASIANPAINT.NS,Basic Materials
-TRENT.NS,Consumer Cyclical
-ULTRACEMCO.NS,Basic Materials
-KOTAKBANK.NS,Financial Services
-SUNPHARMA.NS,Healthcare
-TATASTEEL.NS,Basic Materials
-POWERGRID.NS,Utilities
-CIPLA.NS,Healthcare
-JIOFIN.NS,Financial Services
-BHARTIARTL.NS,Communication Services
-HINDALCO.NS,Basic Materials
-HEROMOTOCO.NS,Consumer Cyclical
-HCLTECH.NS,Technology
-MARUTI.NS,Consumer Cyclical
-BAJFINANCE.NS,Financial Services
-HINDUNILVR.NS,Consumer Defensive
-COALINDIA.NS,Energy
-SBIN.NS,Financial Services
-ETERNAL.NS,Consumer Cyclical
-ONGC.NS,Energy
-TATACONSUM.NS,Consumer Defensive
-BAJAJFINSV.NS,Financial Services
-HDFCLIFE.NS,Financial Services
-ADANIPORTS.NS,Industrials
-ICICIBANK.NS,Financial Services
-GRASIM.NS,Basic Materials
-AXISBANK.NS,Financial Services
-TCS.NS,Technology
-DRREDDY.NS,Healthcare
-HDFCBANK.NS,Financial Services
-TITAN.NS,Consumer Cyclical
-EICHERMOT.NS,Consumer Cyclical
-WIPRO.NS,Technology
-SBILIFE.NS,Financial Services
-TECHM.NS,Technology
-BAJAJ-AUTO.NS,Consumer Cyclical
-NESTLEIND.NS,Consumer Defensive
-INDUSINDBK.NS,Financial Services
-NTPC.NS,Utilities
-JSWSTEEL.NS,Basic Materials
-TATAMOTORS.NS,Consumer Cyclical
-ADANIENT.NS,Energy
+360ONE.NS,Financial Services
+ABB.NS,Capital Goods
+ACC.NS,Construction Materials
+ACMESOLAR.NS,Power
+AIAENG.NS,Capital Goods
+APLAPOLLO.NS,Capital Goods
+AUBANK.NS,Financial Services
+AWL.NS,Fast Moving Consumer Goods
+AXISCADES.NS,Capital Goods
+AADHARHFC.NS,Financial Services
+AARTIIND.NS,Chemicals
+AARTIPHARM.NS,Healthcare
+AAVAS.NS,Financial Services
+ABBOTINDIA.NS,Healthcare
+ACE.NS,Capital Goods
+ACUTAAS.NS,Healthcare
+ADANIENSOL.NS,Power
+ADANIENT.NS,Metals & Mining
+ADANIGREEN.NS,Power
+ADANIPORTS.NS,Services
+ADANIPOWER.NS,Power
+ATGL.NS,Oil Gas & Consumable Fuels
+ABCAPITAL.NS,Financial Services
+ABFRL.NS,Consumer Services
+ABLBL.NS,Consumer Services
+ABREL.NS,Realty
+ABSLAMC.NS,Financial Services
+CPPLUS.NS,Capital Goods
+AVL.NS,Consumer Services
+ADVENZYMES.NS,Healthcare
+AEGISLOG.NS,Oil Gas & Consumable Fuels
+AEGISVOPAK.NS,Oil Gas & Consumable Fuels
+AEQUS.NS,Capital Goods
+AEROFLEX.NS,Capital Goods
+AETHER.NS,Chemicals
+AFCONS.NS,Construction
+AFFLE.NS,Information Technology
+AJANTPHARM.NS,Healthcare
+AKUMS.NS,Healthcare
+ALKEM.NS,Healthcare
+ALKYLAMINE.NS,Chemicals
+ABDL.NS,Fast Moving Consumer Goods
+AMAGI.NS,Information Technology
+ARE&M.NS,Automobile and Auto Components
+AMBER.NS,Consumer Durables
+AMBUJACEM.NS,Construction Materials
+ANANDRATHI.NS,Financial Services
+ANANTRAJ.NS,Realty
+ANGELONE.NS,Financial Services
+ANTHEM.NS,Healthcare
+ANURAS.NS,Chemicals
+APARINDS.NS,Capital Goods
 APOLLOHOSP.NS,Healthcare
-INFY.NS,Technology
-RELIANCE.NS,Energy
-M&M.NS,Consumer Cyclical
+APOLLO.NS,Capital Goods
+APOLLOTYRE.NS,Automobile and Auto Components
+APTUS.NS,Financial Services
+ACI.NS,Chemicals
+ARVINDFASN.NS,Consumer Services
+ARVIND.NS,Textiles
+ASAHIINDIA.NS,Automobile and Auto Components
+ASHAPURMIN.NS,Metals & Mining
+ASHOKLEY.NS,Capital Goods
+ASHOKA.NS,Construction
+ASIANPAINT.NS,Consumer Durables
+ASTERDM.NS,Healthcare
+ASTRAMICRO.NS,Capital Goods
+ASTRAL.NS,Capital Goods
+ATHERENERG.NS,Automobile and Auto Components
+ATLANTAELE.NS,Capital Goods
+ATUL.NS,Chemicals
+AURIONPRO.NS,Information Technology
+AUROPHARMA.NS,Healthcare
+AIIL.NS,Financial Services
+AVALON.NS,Capital Goods
+AVANTIFEED.NS,Fast Moving Consumer Goods
+DMART.NS,Consumer Services
+AXISBANK.NS,Financial Services
+AZAD.NS,Capital Goods
+BEML.NS,Capital Goods
+BLS.NS,Consumer Services
+BSE.NS,Financial Services
+BAGMANE.NS,Realty
+BAJAJ-AUTO.NS,Automobile and Auto Components
+BAJAJCON.NS,Fast Moving Consumer Goods
+BAJFINANCE.NS,Financial Services
+BAJAJFINSV.NS,Financial Services
+BAJAJHLDNG.NS,Financial Services
+BAJAJHFL.NS,Financial Services
+BALAMINES.NS,Chemicals
+BALKRISIND.NS,Automobile and Auto Components
+BALRAMCHIN.NS,Fast Moving Consumer Goods
+BALUFORGE.NS,Capital Goods
+BANCOINDIA.NS,Automobile and Auto Components
+BANDHANBNK.NS,Financial Services
+BANKBARODA.NS,Financial Services
+BANKINDIA.NS,Financial Services
+MAHABANK.NS,Financial Services
+BATAINDIA.NS,Consumer Durables
+BELRISE.NS,Automobile and Auto Components
+BERGEPAINT.NS,Consumer Durables
+BHARATCOAL.NS,Oil Gas & Consumable Fuels
+BDL.NS,Capital Goods
+BEL.NS,Capital Goods
+BHARATFORG.NS,Automobile and Auto Components
+BHEL.NS,Capital Goods
+BPCL.NS,Oil Gas & Consumable Fuels
+BHARTIARTL.NS,Telecommunication
+BHARTIHEXA.NS,Telecommunication
+GROWW.NS,Financial Services
+BIOCON.NS,Healthcare
+BIRLACORPN.NS,Construction Materials
+BSOFT.NS,Information Technology
+BBOX.NS,Information Technology
+BLACKBUCK.NS,Services
+BLUEJET.NS,Healthcare
+BLUESTARCO.NS,Consumer Durables
+BLUESTONE.NS,Consumer Durables
+BORORENEW.NS,Capital Goods
+BOSCHLTD.NS,Automobile and Auto Components
+FIRSTCRY.NS,Consumer Services
+BRIGADE.NS,Realty
+BRITANNIA.NS,Fast Moving Consumer Goods
+BIRET.NS,Realty
+MAPMYINDIA.NS,Information Technology
+CCL.NS,Fast Moving Consumer Goods
+CESC.NS,Power
+CGPOWER.NS,Capital Goods
+CIEINDIA.NS,Automobile and Auto Components
+CMRGREEN.NS,Capital Goods
+CMSINFO.NS,Services
+CRISIL.NS,Financial Services
+CSBBANK.NS,Financial Services
+CAMPUS.NS,Consumer Durables
+CANFINHOME.NS,Financial Services
+CANBK.NS,Financial Services
+CANHLIFE.NS,Financial Services
+CRAMC.NS,Financial Services
+CAPILLARY.NS,Information Technology
+CAPLIPOINT.NS,Healthcare
+CGCL.NS,Financial Services
+CARBORUNIV.NS,Capital Goods
+CARTRADE.NS,Consumer Services
+CASTROLIND.NS,Oil Gas & Consumable Fuels
+CEATLTD.NS,Automobile and Auto Components
+CEIGALL.NS,Construction
+CELLO.NS,Consumer Durables
+CEMPRO.NS,Construction
+CENTRALBK.NS,Financial Services
+CDSL.NS,Financial Services
+CMPDI.NS,Services
+CENTUM.NS,Capital Goods
+CERA.NS,Consumer Durables
+CHALET.NS,Consumer Services
+CHAMBLFERT.NS,Chemicals
+CHENNPETRO.NS,Oil Gas & Consumable Fuels
+CHOICEIN.NS,Financial Services
+CHOLAHLDNG.NS,Financial Services
+CHOLAFIN.NS,Financial Services
+CIPLA.NS,Healthcare
+CUB.NS,Financial Services
+CLEANMAX.NS,Power
+CLEAN.NS,Chemicals
+COALINDIA.NS,Oil Gas & Consumable Fuels
+COCHINSHIP.NS,Capital Goods
+COFORGE.NS,Information Technology
+COHANCE.NS,Healthcare
+COLPAL.NS,Fast Moving Consumer Goods
+CAMS.NS,Financial Services
+CONCORDBIO.NS,Healthcare
+CONCOR.NS,Services
+COROMANDEL.NS,Chemicals
+CRAFTSMAN.NS,Automobile and Auto Components
+CREDITACC.NS,Financial Services
+CROMPTON.NS,Consumer Durables
+CUMMINSIND.NS,Capital Goods
+CUPID.NS,Fast Moving Consumer Goods
+CYIENT.NS,Information Technology
+DCBBANK.NS,Financial Services
+DLF.NS,Realty
+DOMS.NS,Fast Moving Consumer Goods
+DABUR.NS,Fast Moving Consumer Goods
+DALBHARAT.NS,Construction Materials
+DATAPATTNS.NS,Capital Goods
+DATAMATICS.NS,Information Technology
+DEEPAKFERT.NS,Chemicals
+DEEPAKNTR.NS,Chemicals
+DELHIVERY.NS,Services
+DEVYANI.NS,Consumer Services
+DIACABS.NS,Capital Goods
+DBL.NS,Construction
+DIVISLAB.NS,Healthcare
+DIXON.NS,Consumer Durables
+LALPATHLAB.NS,Healthcare
+DRREDDY.NS,Healthcare
+DUMMYINXGN.NS,Construction
+DYNAMATECH.NS,Capital Goods
+EIDPARRY.NS,Fast Moving Consumer Goods
+E2E.NS,Information Technology
+EIHOTEL.NS,Consumer Services
+EMBASSY.NS,Realty
+EPL.NS,Capital Goods
+EDELWEISS.NS,Financial Services
+EICHERMOT.NS,Automobile and Auto Components
+ELECON.NS,Capital Goods
+EMIL.NS,Consumer Services
+ELECTCAST.NS,Capital Goods
+ELGIEQUIP.NS,Capital Goods
+ELLEN.NS,Chemicals
+EMAMILTD.NS,Fast Moving Consumer Goods
+EMBDL.NS,Realty
+EMCURE.NS,Healthcare
+EMMVEE.NS,Capital Goods
+ENDURANCE.NS,Automobile and Auto Components
+ENGINERSIN.NS,Construction
+ENTERO.NS,Consumer Services
+EIEL.NS,Utilities
+EQUITASBNK.NS,Financial Services
+ERIS.NS,Healthcare
+ESCORTS.NS,Capital Goods
+ETERNAL.NS,Consumer Services
+EXIDEIND.NS,Automobile and Auto Components
+NYKAA.NS,Consumer Services
+FEDFINA.NS,Financial Services
+FEDERALBNK.NS,Financial Services
+FACT.NS,Chemicals
+FIEMIND.NS,Automobile and Auto Components
+FINCABLES.NS,Capital Goods
+FINPIPE.NS,Capital Goods
+FSL.NS,Services
+FIVESTAR.NS,Financial Services
+FORCEMOT.NS,Automobile and Auto Components
+FORTIS.NS,Healthcare
+FRACTAL.NS,Information Technology
+UTLSOLAR.NS,Capital Goods
+GAIL.NS,Oil Gas & Consumable Fuels
+GVT&D.NS,Capital Goods
+GMRAIRPORT.NS,Services
+GMRP&UI.NS,Power
+EBGNG.NS,Information Technology
+GABRIEL.NS,Automobile and Auto Components
+GALLANTT.NS,Capital Goods
+GRSE.NS,Capital Goods
+GRWRHITECH.NS,Capital Goods
+GICRE.NS,Financial Services
+GENUSPOWER.NS,Capital Goods
+GILLETTE.NS,Fast Moving Consumer Goods
+GLAND.NS,Healthcare
+GLAXO.NS,Healthcare
+GLENMARK.NS,Healthcare
+MEDANTA.NS,Healthcare
+GPIL.NS,Capital Goods
+GODFRYPHLP.NS,Fast Moving Consumer Goods
+GODREJAGRO.NS,Fast Moving Consumer Goods
+GODREJCP.NS,Fast Moving Consumer Goods
+GODREJIND.NS,Diversified
+GODREJPROP.NS,Realty
+GOKEX.NS,Textiles
+GOKULAGRO.NS,Fast Moving Consumer Goods
+GOLDIAM.NS,Consumer Durables
+GRANULES.NS,Healthcare
+GRAPHITE.NS,Capital Goods
+GRASIM.NS,Construction Materials
+GRAVITA.NS,Metals & Mining
+GESHIP.NS,Services
+GREAVESCOT.NS,Capital Goods
+GRINDWELL.NS,Capital Goods
+GUJALKALI.NS,Chemicals
+GAEL.NS,Fast Moving Consumer Goods
+FLUOROCHEM.NS,Chemicals
+GMDCLTD.NS,Metals & Mining
+GNFC.NS,Chemicals
+GPPL.NS,Services
+GSFC.NS,Chemicals
+HGINFRA.NS,Construction
+HBLENGINE.NS,Capital Goods
+HCLTECH.NS,Information Technology
+HDBFS.NS,Financial Services
+HDFCAMC.NS,Financial Services
+HDFCBANK.NS,Financial Services
+HDFCLIFE.NS,Financial Services
+HEGAM.NS,Capital Goods
+HFCL.NS,Telecommunication
+HAPPSTMNDS.NS,Information Technology
+HAPPYFORGE.NS,Capital Goods
+HAVELLS.NS,Consumer Durables
+HCG.NS,Healthcare
+HERITGFOOD.NS,Fast Moving Consumer Goods
+HEROMOTOCO.NS,Automobile and Auto Components
+HEXT.NS,Information Technology
+HSCL.NS,Chemicals
+HINDALCO.NS,Metals & Mining
+HAL.NS,Capital Goods
+HCC.NS,Construction
+HINDCOPPER.NS,Metals & Mining
+HINDPETRO.NS,Oil Gas & Consumable Fuels
+HINDUNILVR.NS,Fast Moving Consumer Goods
+HINDZINC.NS,Metals & Mining
+POWERINDIA.NS,Capital Goods
+HOMEFIRST.NS,Financial Services
+HONASA.NS,Fast Moving Consumer Goods
+HONAUT.NS,Capital Goods
+HUDCO.NS,Financial Services
+HYUNDAI.NS,Automobile and Auto Components
+ICICIBANK.NS,Financial Services
+ICICILIFE.NS,Financial Services
+ICICIGI.NS,Financial Services
+ICICIAMC.NS,Financial Services
+IDBI.NS,Financial Services
+IDFCFIRSTB.NS,Financial Services
+IFBIND.NS,Consumer Durables
+IFCI.NS,Financial Services
+IIFLCAPS.NS,Financial Services
+IIFL.NS,Financial Services
+INOXINDIA.NS,Capital Goods
+IRB.NS,Construction
+IRCON.NS,Construction
+ITCHOTELS.NS,Consumer Services
+ITC.NS,Fast Moving Consumer Goods
+ITI.NS,Telecommunication
+INDGN.NS,Healthcare
+INDIACEM.NS,Construction Materials
+INDIAGLYCO.NS,Fast Moving Consumer Goods
+INDIAMART.NS,Consumer Services
+INDIANB.NS,Financial Services
+IEX.NS,Financial Services
+INDHOTEL.NS,Consumer Services
+IMFA.NS,Metals & Mining
+IOC.NS,Oil Gas & Consumable Fuels
+IOB.NS,Financial Services
+IRCTC.NS,Consumer Services
+IRFC.NS,Financial Services
+IREDA.NS,Financial Services
+INDIGOPNTS.NS,Consumer Durables
+ICIL.NS,Textiles
+IGL.NS,Oil Gas & Consumable Fuels
+INDUSTOWER.NS,Telecommunication
+INDUSINDBK.NS,Financial Services
+NAUKRI.NS,Consumer Services
+INFY.NS,Information Technology
+INOXWIND.NS,Capital Goods
+INTELLECT.NS,Information Technology
+INDIGO.NS,Services
+IGIL.NS,Services
+IKS.NS,Information Technology
+IONEXCHANG.NS,Utilities
+IPCALAB.NS,Healthcare
+JKCEMENT.NS,Construction Materials
+JAIBALAJI.NS,Metals & Mining
+JBMA.NS,Automobile and Auto Components
+JKPAPER.NS,Forest Materials
+JKTYRE.NS,Automobile and Auto Components
+JMFINANCIL.NS,Financial Services
+JSWCEMENT.NS,Construction Materials
+JSWENERGY.NS,Power
+JSWINFRA.NS,Services
+JSWSTEEL.NS,Metals & Mining
+JAINREC.NS,Metals & Mining
+JPPOWER.NS,Power
+J&KBANK.NS,Financial Services
+JAMNAAUTO.NS,Automobile and Auto Components
+JSFB.NS,Financial Services
+JAYNECOIND.NS,Capital Goods
+JSLL.NS,Consumer Services
+JINDALSAW.NS,Capital Goods
+JSL.NS,Metals & Mining
+JINDALSTEL.NS,Metals & Mining
+JIOFIN.NS,Financial Services
+JUBLFOOD.NS,Consumer Services
+JUBLINGREA.NS,Chemicals
+JUBLPHARMA.NS,Healthcare
+JWL.NS,Capital Goods
+JUSTDIAL.NS,Consumer Services
+JYOTHYLAB.NS,Fast Moving Consumer Goods
+JYOTICNC.NS,Capital Goods
+KPRMILL.NS,Textiles
+KEI.NS,Capital Goods
+KNRCON.NS,Construction
+KPIGREEN.NS,Power
+KPITTECH.NS,Information Technology
+KRBL.NS,Fast Moving Consumer Goods
+KRN.NS,Capital Goods
+KSB.NS,Capital Goods
+KAJARIACER.NS,Consumer Durables
+KPIL.NS,Construction
+KALYANKJIL.NS,Consumer Durables
+KANSAINER.NS,Consumer Durables
+KTKBANK.NS,Financial Services
+KARURVYSYA.NS,Financial Services
+KSCL.NS,Fast Moving Consumer Goods
+KAYNES.NS,Capital Goods
+KEC.NS,Construction
+KFINTECH.NS,Financial Services
+KIRLOSBROS.NS,Capital Goods
+KIRLOSENG.NS,Capital Goods
+KIRLPNU.NS,Capital Goods
+KITEX.NS,Textiles
+KMEW.NS,Services
+KOTAKBANK.NS,Financial Services
+KIMS.NS,Healthcare
+KWIL.NS,Fast Moving Consumer Goods
+LTF.NS,Financial Services
+LTTS.NS,Information Technology
+LGEINDIA.NS,Consumer Durables
+LICHSGFIN.NS,Financial Services
+LTFOODS.NS,Fast Moving Consumer Goods
+LTM.NS,Information Technology
+LT.NS,Construction
+LATENTVIEW.NS,Information Technology
+LAURUSLABS.NS,Healthcare
+LXCHEM.NS,Chemicals
+IXIGO.NS,Consumer Services
+THELEELA.NS,Consumer Services
+LEMONTREE.NS,Consumer Services
+LENSKART.NS,Consumer Services
+LICI.NS,Financial Services
+LINDEINDIA.NS,Chemicals
+LLOYDSENGG.NS,Capital Goods
+LLOYDSENT.NS,Metals & Mining
+LLOYDSME.NS,Metals & Mining
+LODHA.NS,Realty
+LUMAXTECH.NS,Automobile and Auto Components
+LUMAXIND.NS,Automobile and Auto Components
+LUPIN.NS,Healthcare
+MMTC.NS,Services
+MOIL.NS,Metals & Mining
+MRF.NS,Automobile and Auto Components
+MSTCLTD.NS,Services
+MTARTECH.NS,Capital Goods
+MBAPL.NS,Chemicals
+MGL.NS,Oil Gas & Consumable Fuels
+M&MFIN.NS,Financial Services
+M&M.NS,Automobile and Auto Components
+MANAPPURAM.NS,Financial Services
+MRPL.NS,Oil Gas & Consumable Fuels
+MANKIND.NS,Healthcare
+MANORAMA.NS,Fast Moving Consumer Goods
+MARICO.NS,Fast Moving Consumer Goods
+MARKSANS.NS,Healthcare
+MARUTI.NS,Automobile and Auto Components
+MASTEK.NS,Information Technology
+MFSL.NS,Financial Services
+MAXHEALTH.NS,Healthcare
+MAZDOCK.NS,Capital Goods
+MEDPLUS.NS,Consumer Services
+MEESHO.NS,Consumer Services
+METROPOLIS.NS,Healthcare
+MINDACORP.NS,Automobile and Auto Components
+MIDHANI.NS,Capital Goods
+MSUMI.NS,Automobile and Auto Components
+MOTILALOFS.NS,Financial Services
+MPHASIS.NS,Information Technology
+BECTORFOOD.NS,Fast Moving Consumer Goods
+MCX.NS,Financial Services
+MUTHOOTFIN.NS,Financial Services
+NATCOPHARM.NS,Healthcare
+NBCC.NS,Construction
+NCC.NS,Construction
+NEOGEN.NS,Chemicals
+NHPC.NS,Power
+NLCINDIA.NS,Power
+NMDC.NS,Metals & Mining
+NSLNISP.NS,Metals & Mining
+NTPCGREEN.NS,Power
+NTPC.NS,Power
+NH.NS,Healthcare
+NATIONALUM.NS,Metals & Mining
+NFL.NS,Chemicals
+NAVA.NS,Power
+NAVINFLUOR.NS,Chemicals
+NAZARA.NS,Media Entertainment & Publication
+NEPHROPLUS.NS,Healthcare
+NESTLEIND.NS,Fast Moving Consumer Goods
+NETWEB.NS,Information Technology
+NETWORK18.NS,Media Entertainment & Publication
+NEULANDLAB.NS,Healthcare
+NEWGEN.NS,Information Technology
+NAM-INDIA.NS,Financial Services
+NIVABUPA.NS,Financial Services
+NORTHARC.NS,Financial Services
+NUVAMA.NS,Financial Services
+NUVOCO.NS,Construction Materials
+OBEROIRLTY.NS,Realty
+ONGC.NS,Oil Gas & Consumable Fuels
+OIL.NS,Oil Gas & Consumable Fuels
+OLAELEC.NS,Automobile and Auto Components
+OLECTRA.NS,Automobile and Auto Components
+OMNI.NS,Capital Goods
+KISSHT.NS,Financial Services
+PAYTM.NS,Financial Services
+ONESOURCE.NS,Healthcare
+OFSS.NS,Information Technology
+OSWALPUMPS.NS,Capital Goods
+PNGJL.NS,Consumer Durables
+POLICYBZR.NS,Financial Services
+PCJEWELLER.NS,Consumer Durables
+PCBL.NS,Chemicals
+PDSL.NS,Textiles
+PGEL.NS,Consumer Durables
+PIIND.NS,Chemicals
+PNBHOUSING.NS,Financial Services
+PNCINFRA.NS,Construction
+PTC.NS,Power
+PTCIL.NS,Capital Goods
+PVRINOX.NS,Media Entertainment & Publication
+PAGEIND.NS,Textiles
+PAISALO.NS,Financial Services
+PARADEEP.NS,Chemicals
+PARAS.NS,Capital Goods
+PARKHOSPS.NS,Healthcare
+PATANJALI.NS,Fast Moving Consumer Goods
+PGIL.NS,Textiles
+PERSISTENT.NS,Information Technology
+PETRONET.NS,Oil Gas & Consumable Fuels
+PFIZER.NS,Healthcare
+PHOENIXLTD.NS,Realty
+PWL.NS,Consumer Services
+PICCADIL.NS,Fast Moving Consumer Goods
+PIDILITIND.NS,Chemicals
+PINELABS.NS,Financial Services
+PIRAMALFIN.NS,Financial Services
+PPLPHARMA.NS,Healthcare
+POLYMED.NS,Healthcare
+POLYCAB.NS,Capital Goods
+POONAWALLA.NS,Financial Services
+PFC.NS,Financial Services
+POWERGRID.NS,Power
+POWERMECH.NS,Construction
+POWERICA.NS,Capital Goods
+PRAJIND.NS,Capital Goods
+PRECWIRE.NS,Capital Goods
+PREMIERENE.NS,Capital Goods
+PRESTIGE.NS,Realty
+PRICOLLTD.NS,Automobile and Auto Components
+PFOCUS.NS,Media Entertainment & Publication
+PRIVISCL.NS,Chemicals
+PGHL.NS,Healthcare
+PNB.NS,Financial Services
+PURVA.NS,Realty
+QPOWER.NS,Capital Goods
+QUESS.NS,Services
+RRKABEL.NS,Capital Goods
+RBLBANK.NS,Financial Services
+RECLTD.NS,Financial Services
+RHIM.NS,Capital Goods
+RITES.NS,Construction
+RADICO.NS,Fast Moving Consumer Goods
+RVNL.NS,Construction
+RAILTEL.NS,Telecommunication
+RAIN.NS,Chemicals
+RAINBOW.NS,Healthcare
+RALLIS.NS,Chemicals
+RKFORGE.NS,Automobile and Auto Components
+RCF.NS,Chemicals
+RATEGAIN.NS,Information Technology
+RATNAMANI.NS,Capital Goods
+RTNPOWER.NS,Power
+RAYMONDLSL.NS,Textiles
+REDINGTON.NS,Services
+REFEX.NS,Utilities
+RELAXO.NS,Consumer Durables
+RELIANCE.NS,Oil Gas & Consumable Fuels
+RPOWER.NS,Power
+RELIGARE.NS,Financial Services
+RESPONIND.NS,Consumer Durables
+RBA.NS,Consumer Services
+ROUTE.NS,Telecommunication
+RUBICON.NS,Healthcare
+SJS.NS,Automobile and Auto Components
+SBFC.NS,Financial Services
+SBICARD.NS,Financial Services
+SBILIFE.NS,Financial Services
+SEDEMAC.NS,Automobile and Auto Components
+SGMART.NS,Metals & Mining
+SIGMAADV.NS,Capital Goods
+SJVN.NS,Power
+SKYGOLD.NS,Consumer Durables
+SMLMAH.NS,Capital Goods
+SHRIPISTON.NS,Automobile and Auto Components
+SRF.NS,Chemicals
+LOTUSDEV.NS,Realty
+SAFARI.NS,Consumer Durables
+SAGILITY.NS,Information Technology
+SAILIFE.NS,Healthcare
+SAMHI.NS,Consumer Services
+SAMMAANCAP.NS,Financial Services
+MOTHERSON.NS,Automobile and Auto Components
+SANDUMA.NS,Metals & Mining
+SANSERA.NS,Automobile and Auto Components
+SAPPHIRE.NS,Consumer Services
+SARDAEN.NS,Metals & Mining
+SAREGAMA.NS,Media Entertainment & Publication
+SCHAEFFLER.NS,Automobile and Auto Components
+SCHNEIDER.NS,Capital Goods
+SENCO.NS,Consumer Durables
+SENORES.NS,Healthcare
+SHADOWFAX.NS,Services
+SHAILY.NS,Consumer Durables
+SHAKTIPUMP.NS,Capital Goods
+SHARDACROP.NS,Chemicals
+SHAREINDIA.NS,Financial Services
+SFL.NS,Consumer Durables
+SHILCTECH.NS,Capital Goods
+SHILPAMED.NS,Healthcare
+SCI.NS,Services
+SHREECEM.NS,Construction Materials
+RENUKA.NS,Fast Moving Consumer Goods
+SHREEJISPG.NS,Services
+SHRIRAMFIN.NS,Financial Services
+SHYAMMETL.NS,Capital Goods
+ENRIN.NS,Capital Goods
+SIEMENS.NS,Capital Goods
+SIGNATURE.NS,Realty
+SKIPPER.NS,Capital Goods
+SOBHA.NS,Realty
+SOLARINDS.NS,Chemicals
+SONACOMS.NS,Automobile and Auto Components
+SONATSOFTW.NS,Information Technology
+SOUTHBANK.NS,Financial Services
+STARHEALTH.NS,Financial Services
+SBIN.NS,Financial Services
+SAIL.NS,Metals & Mining
+SWSOLAR.NS,Construction
+STLTECH.NS,Telecommunication
+STAR.NS,Healthcare
+STYLAMIND.NS,Consumer Durables
+SUBROS.NS,Capital Goods
+SUDARSCHEM.NS,Chemicals
+SUDEEPPHRM.NS,Chemicals
+SUMICHEM.NS,Chemicals
+SPARC.NS,Healthcare
+SUNPHARMA.NS,Healthcare
+SUNTV.NS,Media Entertainment & Publication
+SUNDARMFIN.NS,Financial Services
+SUNDRMFAST.NS,Automobile and Auto Components
+SUNFLAG.NS,Capital Goods
+SUNTECK.NS,Realty
+SUPREMEIND.NS,Capital Goods
+SPLPETRO.NS,Chemicals
+SUPRIYA.NS,Healthcare
+SURYAROSNI.NS,Capital Goods
+SUVEN.NS,Healthcare
+SUZLON.NS,Capital Goods
+SWANCORP.NS,Chemicals
+SWIGGY.NS,Consumer Services
+SYNGENE.NS,Healthcare
+SYRMA.NS,Capital Goods
+TARC.NS,Realty
+TBOTEK.NS,Consumer Services
+TDPOWERSYS.NS,Capital Goods
+TTKPRESTIG.NS,Consumer Durables
+TVSMOTOR.NS,Automobile and Auto Components
+TVSSCS.NS,Services
+TMB.NS,Financial Services
+TANLA.NS,Information Technology
+TATACAP.NS,Financial Services
+TATACHEM.NS,Chemicals
+TATACOMM.NS,Telecommunication
+TCS.NS,Information Technology
+TATACONSUM.NS,Fast Moving Consumer Goods
+TATAELXSI.NS,Information Technology
+TATAINVEST.NS,Financial Services
+TMCV.NS,Capital Goods
+TMPV.NS,Automobile and Auto Components
+TATAPOWER.NS,Power
+TATASTEEL.NS,Metals & Mining
+TATATECH.NS,Information Technology
+TTML.NS,Telecommunication
+TECHM.NS,Information Technology
+TECHNOE.NS,Construction
+TEGA.NS,Capital Goods
+TEJASNET.NS,Telecommunication
+TENNIND.NS,Automobile and Auto Components
+TEXRAIL.NS,Capital Goods
+THANGAMAYL.NS,Consumer Durables
+NIACL.NS,Financial Services
+RAMCOCEM.NS,Construction Materials
+THERMAX.NS,Capital Goods
+THOMASCOOK.NS,Consumer Services
+THYROCARE.NS,Healthcare
+TI.NS,Fast Moving Consumer Goods
+TIMETECHNO.NS,Capital Goods
+TIMEX.NS,Consumer Durables
+TIMKEN.NS,Capital Goods
+TIPSMUSIC.NS,Media Entertainment & Publication
+TITAGARH.NS,Capital Goods
+TITAN.NS,Consumer Durables
+TORNTPHARM.NS,Healthcare
+TORNTPOWER.NS,Power
+TARIL.NS,Capital Goods
+TRANSRAILL.NS,Capital Goods
+TRENT.NS,Consumer Services
+TRIDENT.NS,Textiles
+TRITURBINE.NS,Capital Goods
+TIINDIA.NS,Automobile and Auto Components
+UCOBANK.NS,Financial Services
+UNOMINDA.NS,Automobile and Auto Components
+UPL.NS,Chemicals
+UTIAMC.NS,Financial Services
+UJJIVANSFB.NS,Financial Services
+ULTRACEMCO.NS,Construction Materials
+UNIMECH.NS,Capital Goods
+UNIONBANK.NS,Financial Services
+UBL.NS,Fast Moving Consumer Goods
+UNITDSPR.NS,Fast Moving Consumer Goods
+URBANCO.NS,Consumer Services
+USHAMART.NS,Capital Goods
+VGUARD.NS,Consumer Durables
+VMART.NS,Consumer Services
+VIPIND.NS,Consumer Durables
+V2RETAIL.NS,Consumer Services
+DBREALTY.NS,Realty
+WABAG.NS,Utilities
+VAIBHAVGBL.NS,Consumer Durables
+VTL.NS,Textiles
+VBL.NS,Fast Moving Consumer Goods
+MANYAVAR.NS,Consumer Services
+VAML.NS,Metals & Mining
+VISL.NS,Metals & Mining
+VEDL.NS,Metals & Mining
+VOGL.NS,Oil Gas & Consumable Fuels
+VEDPOWER.NS,Power
+VESUVIUS.NS,Capital Goods
+VIJAYA.NS,Healthcare
+VIKRAMSOLR.NS,Capital Goods
+VMM.NS,Consumer Services
+VIYASH.NS,Healthcare
+IDEA.NS,Telecommunication
+VOLTAMP.NS,Capital Goods
+VOLTAS.NS,Consumer Durables
+WAAREEENER.NS,Capital Goods
+WAAREERTL.NS,Capital Goods
+WAKEFIT.NS,Consumer Durables
+WEWORK.NS,Services
+WEBELSOLAR.NS,Capital Goods
+WELCORP.NS,Capital Goods
+WELENT.NS,Construction
+WELSPUNLIV.NS,Textiles
+WESTLIFE.NS,Consumer Services
+WHIRLPOOL.NS,Consumer Durables
+WIPRO.NS,Information Technology
+WOCKPHARMA.NS,Healthcare
+YATHARTH.NS,Healthcare
+YESBANK.NS,Financial Services
+ZFCVINDIA.NS,Automobile and Auto Components
+ZAGGLE.NS,Information Technology
+ZEEL.NS,Media Entertainment & Publication
+ZENTEC.NS,Capital Goods
+ZENSARTECH.NS,Information Technology
+ZYDUSLIFE.NS,Healthcare
+ZYDUSWELL.NS,Fast Moving Consumer Goods
+ECLERX.NS,Services

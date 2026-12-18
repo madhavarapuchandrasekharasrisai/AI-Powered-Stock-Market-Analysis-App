@@ -157,7 +157,12 @@ def get_index_details(category):
 def get_market_details_groq(index_name, df_summary):
     """Use Groq API to generate market details summary."""
     # Securely retrieve GROQ_API_KEY from Streamlit secrets or environment
-    groq_api_key = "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"
+    try:
+        groq_api_key = st.secrets.get("GROQ_API_KEY")
+    except Exception:
+        groq_api_key = None
+    if not groq_api_key:
+        groq_api_key = os.getenv("GROQ_API_KEY")
     if not groq_api_key:
         return "Groq API key not configured. Please set GROQ_API_KEY in secrets.toml or as an environment variable."
 
